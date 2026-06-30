@@ -7,6 +7,7 @@ per call in USDC on Base via **x402**. No API key, no account.
 
 **Endpoint (remote, Streamable HTTP):** `https://blockchainanalysis.io/api/mcp`
 **Docs:** https://blockchainanalysis.io/tools/mcp
+**Tutorial:** [Build a compliance agent in 5 minutes](TUTORIAL.md)
 
 ## Install
 
