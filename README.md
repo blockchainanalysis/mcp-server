@@ -34,6 +34,7 @@ claude mcp add --transport http blockchainanalysis https://blockchainanalysis.io
 | `list_supported_chains` | Free | Discover tools, chains and pricing. |
 | `screen_address` | $1.50 | Screen a wallet against 1B+ entity labels (OFAC/EU/UN/UK/Swiss sanctions, scam, mixer, exchange). |
 | `kyt_risk` | $2.00 | KYT risk verdict: sanctions + entity + VASP score + cluster → one risk level. |
+| `kyt_tx` | $1.50 | Transaction KYT: screens BOTH counterparties (from → to) → combined risk + block/review/allow recommendation + directional flags. |
 | `oracle_verdict` | $1.00 | Consumer-protection verdict (safe / caution / high_risk) + 0–100 score. |
 
 Paid tools settle per call in USDC on Base via x402 — your agent's wallet pays,
@@ -41,3 +42,15 @@ no account needed. Prefer accounts + invoicing? Use the REST API at
 https://blockchainanalysis.io/api
 
 Results are observational and time-bound, not legal advice.
+
+## Agent Skills
+
+Teach your coding agent *when and how* to call these tools (pre-transaction
+compliance gate, token safety) with our Agent Skills — portable across Claude
+Code, Codex, Cursor, and 30+ tools:
+
+```bash
+npx skills add blockchainanalysis/skills
+```
+
+Repo: https://github.com/blockchainanalysis/skills
